@@ -1,0 +1,29 @@
+.misval-page { background: var(--warm-white); min-height: calc(100vh - 64px); padding: 40px 24px 60px; }
+.misval-inner { max-width: 800px; margin: 0 auto; }
+
+.val-grid { display: flex; flex-direction: column; gap: 14px; margin-top: 28px; }
+
+.val-card {
+  background: white; border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 20px;
+  display: flex; flex-direction: column; gap: 10px;
+  transition: box-shadow var(--transition);
+}
+.val-card:hover { box-shadow: 0 4px 20px var(--shadow); }
+
+.val-card-top { display: flex; align-items: center; gap: 12px; }
+.val-card-score { font-weight: 700; color: var(--gold); font-size: 15px; }
+
+.val-card-receta {
+  font-family: var(--font-display); font-size: 18px;
+  color: var(--ink); font-weight: 600;
+}
+.val-card-receta:hover { color: var(--terracotta); }
+
+.val-card-comentario {
+  font-size: 14px; color: var(--ink-light); font-style: italic;
+  border-left: 3px solid var(--terracotta-pale);
+  padding-left: 12px; line-height: 1.6;
+}
+
+.val-card-actions { display: flex; justify-content: flex-end; }

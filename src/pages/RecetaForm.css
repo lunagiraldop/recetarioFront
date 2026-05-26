@@ -1,0 +1,56 @@
+.form-page {
+  min-height: calc(100vh - 64px);
+  background: var(--cream);
+  padding: 40px 24px 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.form-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  width: 100%;
+  max-width: 620px;
+  height: fit-content;
+}
+
+.form-title {
+  font-family: var(--font-display);
+  font-size: 30px;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.form-sub {
+  font-size: 14px;
+  color: var(--ink-light);
+  margin-bottom: 28px;
+}
+
+.receta-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 8px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 500px) {
+  .form-row { grid-template-columns: 1fr; }
+  .form-card { padding: 24px; }
+}
